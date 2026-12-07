@@ -1,0 +1,331 @@
+{
+ "agnikul.in": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "atherenergy.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "bellatrix.aero": {
+  "mx": [
+   "mx.zoho.in",
+   "mx2.zoho.in",
+   "mx3.zoho.in"
+  ],
+  "published": [
+   "info@bellatrix.aero"
+  ]
+ },
+ "bharatpe.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "browserstack.com": {
+  "mx": [
+   "smtp.google.com",
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": [
+   "careers@browserstack.com"
+  ]
+ },
+ "clevertap.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": []
+ },
+ "countrydelight.in": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "cred.club": {
+  "mx": [
+   "smtp.google.com"
+  ],
+  "published": []
+ },
+ "dhruvaspace.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": [
+   "careers@dhruvaspace.com",
+   "info@dhruvaspace.com"
+  ]
+ },
+ "dream11.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": []
+ },
+ "groww.in": {
+  "mx": [
+   "smtp.google.com",
+   "mailstream-eu1.mxrecord.io",
+   "mailstream-bom.mxrecord.mx",
+   "mailstream-central.mxrecord.mx",
+   "mailstream-east.mxrecord.io",
+   "mailstream-west.mxrecord.io"
+  ],
+  "published": []
+ },
+ "gupshup.ai": {
+  "mx": [
+   "smtp.google.com"
+  ],
+  "published": []
+ },
+ "hasura.io": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": []
+ },
+ "healthifyme.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "aspmx3.googlemail.com",
+   "aspmx2.googlemail.com"
+  ],
+  "published": []
+ },
+ "lenskart.com": {
+  "mx": [
+   "mxb-00ac8d01.gslb.pphosted.com",
+   "mxa-00ac8d01.gslb.pphosted.com"
+  ],
+  "published": []
+ },
+ "meesho.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": []
+ },
+ "moglix.com": {
+  "mx": [
+   "moglix-com.mail.protection.outlook.com"
+  ],
+  "published": []
+ },
+ "pharmeasy.in": {
+  "mx": [
+   "mxb-00a60201.gslb.pphosted.com",
+   "mxa-00a60201.gslb.pphosted.com"
+  ],
+  "published": []
+ },
+ "pw.live": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com",
+   "inbound.mailersend.net"
+  ],
+  "published": []
+ },
+ "pinelabs.com": {
+  "mx": [
+   "pinelabs.in.tmes-in.trendmicro.com",
+   "pinelabs-com.mail.protection.outlook.com"
+  ],
+  "published": []
+ },
+ "pixxel.space": {
+  "mx": [
+   "smtp.google.com"
+  ],
+  "published": []
+ },
+ "porter.in": {
+  "mx": [
+   "mxa-00a5d002.gslb.pphosted.com",
+   "mxb-00a5d002.gslb.pphosted.com"
+  ],
+  "published": []
+ },
+ "postman.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com"
+  ],
+  "published": [
+   "info@postman.com"
+  ]
+ },
+ "rapido.bike": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "inbound-smtp.eu-west-1.amazonaws.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "razorpay.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "sarvam.ai": {
+  "mx": [
+   "smtp.google.com"
+  ],
+  "published": []
+ },
+ "sharechat.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "skyroot.in": {
+  "mx": [
+   "skyroot-in-1.fortimailcloud.com",
+   "skyroot-in-2.fortimailcloud.com",
+   "skyroot-in.mail.protection.outlook.com"
+  ],
+  "published": []
+ },
+ "ultraviolette.com": {
+  "mx": [
+   "ultraviolette-com.mail.protection.outlook.com"
+  ],
+  "published": [
+   "careers@ultraviolette.com",
+   "info@ultraviolette.com"
+  ]
+ },
+ "unacademy.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": []
+ },
+ "uniphore.com": {
+  "mx": [
+   "uniphore-com.mail.protection.outlook.com"
+  ],
+  "published": []
+ },
+ "urbancompany.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx2.googlemail.com",
+   "aspmx3.googlemail.com"
+  ],
+  "published": []
+ },
+ "whatfix.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "yellow.ai": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt3.aspmx.l.google.com",
+   "alt4.aspmx.l.google.com"
+  ],
+  "published": []
+ },
+ "zeptonow.com": {
+  "mx": [
+   "smtp.google.com"
+  ],
+  "published": []
+ },
+ "zerodha.com": {
+  "mx": [
+   "aspmx.l.google.com",
+   "alt1.aspmx.l.google.com",
+   "alt2.aspmx.l.google.com",
+   "aspmx3.googlemail.com",
+   "aspmx2.googlemail.com"
+  ],
+  "published": []
+ }
+}

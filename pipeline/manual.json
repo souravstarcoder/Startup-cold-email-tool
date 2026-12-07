@@ -1,0 +1,247 @@
+{
+ "companies": [
+  {
+   "name": "Razorpay",
+   "domain": "razorpay.com",
+   "sector": "Fintech",
+   "why": "Developer-first payments with hard reliability problems",
+   "city": "Bengaluru",
+   "founded": 2014,
+   "summary": "Indian payments and business banking company.",
+   "source": "https://yourstory.com/2017/08/razorpay-digital-payments-platform",
+   "founders": [
+    "Harshil Mathur",
+    "Shashank Kumar"
+   ]
+  },
+  {
+   "name": "Groww",
+   "domain": "groww.in",
+   "sector": "Fintech",
+   "why": "Consumer investing at very large scale",
+   "city": "Bengaluru",
+   "founded": null,
+   "summary": "Indian investing app for stocks and mutual funds.",
+   "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+   "founders": [
+    "Lalit Keshre",
+    "Harsh Jain",
+    "Neeraj Singh",
+    "Ishan Bansal"
+   ]
+  },
+  {
+   "name": "Postman",
+   "domain": "postman.com",
+   "sector": "Developer tools",
+   "why": "Global developer product built from India",
+   "city": "",
+   "founded": 2014,
+   "summary": "API development platform started in India.",
+   "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman",
+   "founders": [
+    "Abhinav Asthana",
+    "Ankit Sobti",
+    "Abhijit Kane"
+   ]
+  },
+  {
+   "name": "Zepto",
+   "domain": "zeptonow.com",
+   "sector": "Quick commerce",
+   "why": "Fast-moving logistics and young founders",
+   "city": "",
+   "founded": 2021,
+   "summary": "Quick grocery delivery company.",
+   "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12",
+   "founders": [
+    "Aadit Palicha",
+    "Kaivalya Vohra"
+   ]
+  },
+  {
+   "name": "Hasura",
+   "domain": "hasura.io",
+   "sector": "Developer tools",
+   "why": "Open-source data APIs",
+   "city": "",
+   "founded": null,
+   "summary": "Open-source engine that serves data APIs.",
+   "source": "https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years",
+   "founders": [
+    "Tanmai Gopal",
+    "Rajoshi Ghosh"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "company": "Razorpay",
+   "founder": "Harshil Mathur",
+   "kind": "education",
+   "name": "IIT Roorkee",
+   "source": "https://yourstory.com/2019/07/mavericks-harshil-mathur-startup-razorpay",
+   "evidence": "Reported as an IIT Roorkee alumnus"
+  },
+  {
+   "company": "Razorpay",
+   "founder": "Harshil Mathur",
+   "kind": "work",
+   "name": "Schlumberger",
+   "source": "https://yourstory.com/2017/08/razorpay-digital-payments-platform",
+   "evidence": "Reported as working at Schlumberger before Razorpay"
+  },
+  {
+   "company": "Razorpay",
+   "founder": "Shashank Kumar",
+   "kind": "education",
+   "name": "IIT Roorkee",
+   "source": "https://yourstory.com/2019/07/mavericks-harshil-mathur-startup-razorpay",
+   "evidence": "Reported as an IIT Roorkee alumnus"
+  },
+  {
+   "company": "Razorpay",
+   "founder": "Shashank Kumar",
+   "kind": "work",
+   "name": "Microsoft",
+   "source": "https://yourstory.com/2017/08/razorpay-digital-payments-platform",
+   "evidence": "Reported as working at Microsoft before Razorpay"
+  },
+  {
+   "company": "Groww",
+   "founder": "Lalit Keshre",
+   "kind": "work",
+   "name": "Flipkart",
+   "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia",
+   "evidence": "Groww's founders are reported as former Flipkart staff"
+  },
+  {
+   "company": "Groww",
+   "founder": "Harsh Jain",
+   "kind": "work",
+   "name": "Flipkart",
+   "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia",
+   "evidence": "Groww's founders are reported as former Flipkart staff"
+  },
+  {
+   "company": "Groww",
+   "founder": "Neeraj Singh",
+   "kind": "work",
+   "name": "Flipkart",
+   "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia",
+   "evidence": "Groww's founders are reported as former Flipkart staff"
+  },
+  {
+   "company": "Groww",
+   "founder": "Ishan Bansal",
+   "kind": "work",
+   "name": "Flipkart",
+   "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia",
+   "evidence": "Groww's founders are reported as former Flipkart staff"
+  },
+  {
+   "company": "Groww",
+   "founder": "Lalit Keshre",
+   "kind": "education",
+   "name": "IIT Bombay",
+   "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+   "evidence": "Listed as an IIT Bombay graduate"
+  },
+  {
+   "company": "Groww",
+   "founder": "Harsh Jain",
+   "kind": "education",
+   "name": "IIT Delhi",
+   "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+   "evidence": "Listed as an IIT Delhi graduate"
+  },
+  {
+   "company": "Postman",
+   "founder": "Abhinav Asthana",
+   "kind": "education",
+   "name": "BITS Pilani",
+   "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman",
+   "evidence": "Reported as having studied at BITS Pilani"
+  },
+  {
+   "company": "Postman",
+   "founder": "Abhinav Asthana",
+   "kind": "work",
+   "name": "Yahoo",
+   "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman",
+   "evidence": "Reported as having interned at Yahoo"
+  },
+  {
+   "company": "Zepto",
+   "founder": "Aadit Palicha",
+   "kind": "education",
+   "name": "Stanford University",
+   "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12",
+   "evidence": "Reported as a Stanford computer science dropout"
+  },
+  {
+   "company": "Zepto",
+   "founder": "Kaivalya Vohra",
+   "kind": "education",
+   "name": "Stanford University",
+   "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12",
+   "evidence": "Reported as a Stanford computer science dropout"
+  },
+  {
+   "company": "Hasura",
+   "founder": "Tanmai Gopal",
+   "kind": "education",
+   "name": "IIT Madras",
+   "source": "https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years",
+   "evidence": "Described as an IIT Madras alumnus"
+  },
+  {
+   "company": "Ather Energy",
+   "founder": "Tarun Mehta",
+   "kind": "education",
+   "name": "IIT Madras",
+   "source": "https://yourstory.com/2016/02/ather-energy",
+   "evidence": "Reported as an IIT Madras alumnus"
+  },
+  {
+   "company": "Ather Energy",
+   "founder": "Swapnil Jain",
+   "kind": "education",
+   "name": "IIT Madras",
+   "source": "https://yourstory.com/2016/02/ather-energy",
+   "evidence": "Reported as an IIT Madras alumnus"
+  },
+  {
+   "company": "Urban Company",
+   "founder": "Varun Khaitan",
+   "kind": "education",
+   "name": "IIT Kanpur",
+   "source": "https://iitk.ac.in/dora/profile/varun-khaitan",
+   "evidence": "IIT Kanpur profile lists an alumnus profile"
+  },
+  {
+   "company": "Urban Company",
+   "founder": "Abhiraj Singh Bhal",
+   "kind": "education",
+   "name": "IIT Kanpur",
+   "source": "https://startuptalky.com/urban-company-success-story",
+   "evidence": "Reported as an IIT Kanpur graduate"
+  },
+  {
+   "company": "Urban Company",
+   "founder": "Abhiraj Singh Bhal",
+   "kind": "work",
+   "name": "Boston Consulting Group",
+   "source": "https://startuptalky.com/urban-company-success-story",
+   "evidence": "Reported as a former BCG consultant"
+  },
+  {
+   "company": "Skyroot Aerospace",
+   "founder": "Pawan Kumar Chandana",
+   "kind": "education",
+   "name": "IIT Kharagpur",
+   "source": "https://www.ibtimes.co.in/pawan-chandana-bharath-daka-duo-behind-indias-historic-vikram-1-mission-903977",
+   "evidence": "Reported as an IIT Kharagpur alumnus"
+  }
+ ]
+}

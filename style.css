@@ -1,0 +1,43 @@
+:root { --bg:#f7f6f3; --card:#fff; --ink:#1a1c23; --muted:#686d7a; --line:#e3e1db; --accent:#3b5bdb; --soft:#eef1fd; --good:#1b7f4b; --warn:#9a6100; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#121318; --card:#1b1d24; --ink:#e9eaee; --muted:#9a9fac; --line:#2e313b; --accent:#7d96ff; --soft:#232843; --good:#5fca93; --warn:#e0a83e; }
+}
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+header { position:sticky; top:0; z-index:2; display:flex; flex-wrap:wrap; gap:16px; align-items:center; padding:12px 24px; background:var(--card); border-bottom:1px solid var(--line); }
+.brand { font-weight:800; font-size:18px; margin-right:auto; } .brand span { color:var(--accent); }
+main { max-width:1040px; margin:0 auto; padding:24px 16px 64px; }
+h1 { margin:0 0 4px; font-size:26px; } h2 { margin:0 0 12px; font-size:16px; } h3 { margin:18px 0 6px; font-size:14px; }
+.muted { color:var(--muted); }
+a { color:var(--accent); }
+button, input, select, textarea { font:inherit; color:inherit; }
+button, .button { cursor:pointer; padding:8px 14px; border-radius:8px; border:1px solid var(--line); background:var(--card); text-decoration:none; display:inline-block; }
+button.primary, .button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+nav button { border-color:transparent; } nav button.active { background:var(--soft); color:var(--accent); font-weight:600; }
+input:not([type=checkbox]):not([type=file]), select, textarea { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--bg); }
+label { display:block; margin-bottom:10px; font-size:13px; color:var(--muted); } label input, label textarea { margin-top:4px; color:var(--ink); }
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:16px; margin-top:16px; align-items:start; }
+.two { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:10px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:10px 0; }
+.drop { border:1px dashed var(--line); border-radius:8px; padding:12px; } .drop input { display:block; }
+fieldset { border:0; padding:0; margin:0 0 10px; } legend { font-size:13px; color:var(--muted); margin-bottom:4px; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; }
+.chip { border:1px solid var(--line); border-radius:99px; padding:2px 10px; font-size:12px; color:var(--ink); margin:0; }
+label.chip:has(input:checked) { background:var(--soft); border-color:var(--accent); }
+.chip input { position:absolute; opacity:0; } label.chip:has(input:focus-visible) { outline:2px solid var(--accent); }
+.chip.reason { background:var(--soft); border-color:transparent; }
+.filters > input, .filters > select { width:auto; flex:1 1 180px; } .check { margin:0; }
+.person { display:flex; gap:14px; align-items:center; margin-bottom:8px; padding:14px 16px; }
+.person .who { flex:1; min-width:0; }
+.score { width:44px; height:44px; flex:none; border-radius:50%; display:grid; place-items:center; background:var(--soft); color:var(--accent); font-weight:700; }
+.table-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; margin-bottom:12px; }
+table { width:100%; border-collapse:collapse; font-size:14px; } th, td { text-align:left; padding:8px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+td select, td input:not([type=checkbox]) { min-width:130px; }
+.stat { padding:8px 16px; text-align:center; } .stat b { display:block; font-size:20px; }
+dialog { width:min(720px, 96vw); max-height:92vh; padding:0; border:1px solid var(--line); border-radius:14px; background:var(--card); color:var(--ink); }
+dialog::backdrop { background:rgb(0 0 0 / .45); }
+#panelBody { padding:20px 22px; }
+.tag { font-size:12px; padding:1px 8px; border-radius:99px; border:1px solid currentColor; color:var(--warn); } .tag.good { color:var(--good); }
+blockquote { margin:4px 0 8px; padding-left:10px; border-left:3px solid var(--line); color:var(--muted); font-size:13px; }
+.notice { background:var(--soft); border-radius:8px; padding:10px 12px; font-size:13px; }

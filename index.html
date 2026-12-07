@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Startup-cold-email-tool — cold email to Indian startup founders</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">Startup-<span>cold-email-tool</span></div>
+  <nav>
+    <button data-tab="background">1 · Background</button>
+    <button data-tab="people">2 · People</button>
+    <button data-tab="tracker">3 · Outreach</button>
+  </nav>
+</header>
+
+<main>
+  <section id="background">
+    <h1>Add your background</h1>
+    <p class="muted">Everything stays in this browser. Nothing is uploaded to a server.</p>
+    <div class="grid">
+      <div class="card">
+        <h2>Your CV</h2>
+        <label class="drop">Upload PDF or .txt<input type="file" id="cvFile" accept=".pdf,.txt,.md"></label>
+        <textarea id="cvText" rows="14" placeholder="…or paste your CV or profile here"></textarea>
+        <div class="row">
+          <button class="primary" id="extract">Extract facts</button>
+          <button id="sample">Try a sample CV</button>
+        </div>
+        <p id="cvStatus" class="muted" role="status"></p>
+      </div>
+      <form class="card" id="profileForm">
+        <h2>Facts we will use <small class="muted">— check and fix them</small></h2>
+        <div class="two">
+          <label>Your name<input name="name" required></label>
+          <label>Your email (test sends go here)<input name="email" type="email" required></label>
+        </div>
+        <label>One-line headline<input name="headline" placeholder="a final-year CS student at …"></label>
+        <label>Colleges (one per line)<textarea name="education" rows="2"></textarea></label>
+        <label>Past companies (one per line)<textarea name="companies" rows="2"></textarea></label>
+        <label>Skills (comma separated, strongest first)<input name="skills"></label>
+        <fieldset><legend>Sectors you care about</legend><div id="interests" class="chips"></div></fieldset>
+        <div class="two">
+          <label>Role you want<input name="role" placeholder="full-stack engineering"></label>
+          <label>Preferred city<input name="city" placeholder="Bengaluru"></label>
+        </div>
+        <label>One thing you built (finish “Recently, …”)<input name="project" placeholder="I shipped a …"></label>
+        <button class="primary">Find my people →</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="people" hidden>
+    <h1>People to contact</h1>
+    <p class="muted" id="dbNote"></p>
+    <div class="row filters">
+      <input id="search" placeholder="Search name or company">
+      <select id="sectorFilter"></select>
+      <label class="check"><input type="checkbox" id="commonOnly"> Only with common ground</label>
+    </div>
+    <div id="peopleList"></div>
+    <button id="more">Show more</button>
+  </section>
+
+  <section id="tracker" hidden>
+    <h1>Track outreach</h1>
+    <div class="row" id="stats"></div>
+    <div class="table-wrap"><table id="trackTable"></table></div>
+    <button id="exportCsv">Export CSV</button>
+  </section>
+</main>
+
+<dialog id="panel"><div id="panelBody"></div></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1026 @@
+{
+ "built": "2026-12-07",
+ "licence": "Facts from Wikipedia (CC BY-SA 4.0) and Wikidata (CC0)",
+ "companies": [
+  {
+   "name": "Agnikul Cosmos",
+   "domain": "agnikul.in",
+   "sector": "Space",
+   "why": "3D-printed rocket engines",
+   "city": "Chennai",
+   "founded": 2017,
+   "summary": "AgniKul Cosmos Private Limited is an Indian private aerospace manufacturer and commercial launch service provider based in National Centre for Combustion Research and Development (NCCRD) of IIT Madras, Chennai. The start up aims to develop and launch its own small-lift launch vehicle such as the Agnibaan, capable of placing 100 kg (220 lb) payload into a 700 km (430 mi) orbit.",
+   "source": "https://en.wikipedia.org/wiki/AgniKul_Cosmos",
+   "founders": [
+    {
+     "name": "Srinath Ravichandran",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Ather Energy",
+   "domain": "atherenergy.com",
+   "sector": "EV",
+   "why": "Hardware and software built together",
+   "city": "Bengaluru",
+   "founded": 2013,
+   "summary": "Ather Energy is an Indian electric two-wheeler manufacturer headquartered in Bengaluru. It was founded by Tarun Mehta and Swapnil Jain in 2013.",
+   "source": "https://en.wikipedia.org/wiki/Ather_Energy",
+   "founders": [
+    {
+     "name": "Tarun Mehta",
+     "education": [
+      {
+       "name": "IIT Madras",
+       "evidence": "Reported as an IIT Madras alumnus",
+       "source": "https://yourstory.com/2016/02/ather-energy"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Swapnil Jain",
+     "education": [
+      {
+       "name": "IIT Madras",
+       "evidence": "Reported as an IIT Madras alumnus",
+       "source": "https://yourstory.com/2016/02/ather-energy"
+      }
+     ],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Bellatrix Aerospace",
+   "domain": "bellatrix.aero",
+   "sector": "Space",
+   "why": "Satellite propulsion",
+   "city": "Bengaluru",
+   "founded": 2015,
+   "summary": "Bellatrix Aerospace is a private Indian aerospace manufacturer and small satellite manufacturing company, headquartered in Bengaluru, Karnataka. The company was established in 2015 and in June 2022, the company raised $8 million in a Series A funding round to pursue the development of in-space propulsion systems.",
+   "source": "https://en.wikipedia.org/wiki/Bellatrix_Aerospace",
+   "founders": [
+    {
+     "name": "Rohan M Ganapathy",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Yashas Karanam",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "BharatPe",
+   "domain": "bharatpe.com",
+   "sector": "Fintech",
+   "why": "Merchant payments for small businesses",
+   "city": "New Delhi",
+   "founded": 2018,
+   "summary": "BharatPe is an Indian fintech company headquartered in New Delhi (Delhi NCR) that provides digital payment and financial services to small merchants and Grocery stores. Founded in 2018, the company offers unified QR code payment acceptance, point-of-sale (POS) devices, and merchant credit facilities.",
+   "source": "https://en.wikipedia.org/wiki/BharatPe",
+   "founders": [
+    {
+     "name": "Ashneer Grover",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Shashvat Nakrani",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Bhavik Koladiya",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "BrowserStack",
+   "domain": "browserstack.com",
+   "sector": "Developer tools",
+   "why": "Global developer infrastructure",
+   "city": "Mumbai",
+   "founded": 2011,
+   "summary": "BrowserStack is a cloud-based software testing platform founded in 2011. It provides tools for testing websites and mobile applications across multiple devices, browsers, and operating systems.",
+   "source": "https://en.wikipedia.org/wiki/BrowserStack",
+   "founders": [
+    {
+     "name": "Ritesh Arora",
+     "education": [
+      {
+       "name": "Indian Institute of Technology Bombay",
+       "evidence": "BrowserStack was co-founded in 2011 by Ritesh Arora and Nakul Aggarwal, alumni of the Indian Institute of Technology Bombay",
+       "source": "https://en.wikipedia.org/wiki/BrowserStack"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Nakul Aggarwal",
+     "education": [
+      {
+       "name": "Indian Institute of Technology Bombay",
+       "evidence": "BrowserStack was co-founded in 2011 by Ritesh Arora and Nakul Aggarwal, alumni of the Indian Institute of Technology Bombay",
+       "source": "https://en.wikipedia.org/wiki/BrowserStack"
+      }
+     ],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "CleverTap",
+   "domain": "clevertap.com",
+   "sector": "SaaS",
+   "why": "Real-time engagement data at scale",
+   "city": "San Francisco",
+   "founded": 2013,
+   "summary": "CleverTap is an American customer engagement and retention platform. Its platform allows B2C brands to send contextual and personalised messages to their customers.",
+   "source": "https://en.wikipedia.org/wiki/CleverTap",
+   "founders": [
+    {
+     "name": "Sunil Thomas",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Suresh Kondamudi",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Anand Jain",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Country Delight",
+   "domain": "countrydelight.in",
+   "sector": "Consumer",
+   "why": "Subscription fresh food",
+   "city": "Gurugram",
+   "founded": 2015,
+   "summary": "Country Delight is an Indian online milk and grocery delivery platform. Founded in 2015 by Chakradhar Gade and Nitin Kaushal.",
+   "source": "https://en.wikipedia.org/wiki/Country_Delight",
+   "founders": [
+    {
+     "name": "Chakradhar Gade",
+     "education": [
+      {
+       "name": "IIM Indore",
+       "evidence": "Founded in 2015 it by IIM Indore graduates Chakradhar Gade and Nitin Kaushal",
+       "source": "https://en.wikipedia.org/wiki/Country_Delight"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Nitin Kaushal",
+     "education": [
+      {
+       "name": "IIM Indore",
+       "evidence": "Founded in 2015 it by IIM Indore graduates Chakradhar Gade and Nitin Kaushal",
+       "source": "https://en.wikipedia.org/wiki/Country_Delight"
+      }
+     ],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "CRED",
+   "domain": "cred.club",
+   "sector": "Fintech",
+   "why": "Known for product design quality",
+   "city": "Bengaluru",
+   "founded": 2018,
+   "summary": "CRED, legally known as Dreamplug Technologies Private Limited, is an Indian financial technology company headquartered in Bengaluru, Karnataka. Founded in 2018 by Kunal Shah, the company operates a platform for bill payments, lending, and other financial services.",
+   "source": "https://en.wikipedia.org/wiki/Cred_%28company%29",
+   "founders": [
+    {
+     "name": "Kunal Shah",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Dhruva Space",
+   "domain": "dhruvaspace.com",
+   "sector": "Space",
+   "why": "Satellite platforms",
+   "city": "Hyderabad",
+   "founded": 2012,
+   "summary": "Dhruva Space Private Limited is an Indian private aerospace manufacturer headquartered in Hyderabad, Telangana. Founded in 2012 by Sanjay Srikanth Nekkanti, the company is engaged in the development of small satellites in the commercial, governmental and academic markets.",
+   "source": "https://en.wikipedia.org/wiki/Dhruva_Space",
+   "founders": [
+    {
+     "name": "Sanjay Srikanth Nekkanti",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Dream11",
+   "domain": "dream11.com",
+   "sector": "Gaming",
+   "why": "Extreme traffic spikes",
+   "city": "Mumbai",
+   "founded": 2008,
+   "summary": "Dream11 is an Indian fantasy sports platform that allows users to play daily fantasy sports contests, primarily in cricket. The platform allowed users to take part in paid and free contests by assembling a virtual team of real-life players, and score points based on those players' actual statistical performance on the field of play.",
+   "source": "https://en.wikipedia.org/wiki/Dream11",
+   "founders": [
+    {
+     "name": "Harsh Jain",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Groww",
+   "domain": "groww.in",
+   "sector": "Fintech",
+   "why": "Consumer investing at very large scale",
+   "city": "Bengaluru",
+   "founded": null,
+   "summary": "Indian investing app for stocks and mutual funds.",
+   "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more",
+   "founders": [
+    {
+     "name": "Lalit Keshre",
+     "education": [
+      {
+       "name": "IIT Bombay",
+       "evidence": "Listed as an IIT Bombay graduate",
+       "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      }
+     ],
+     "work": [
+      {
+       "name": "Flipkart",
+       "evidence": "Groww's founders are reported as former Flipkart staff",
+       "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia"
+      }
+     ]
+    },
+    {
+     "name": "Harsh Jain",
+     "education": [
+      {
+       "name": "IIT Delhi",
+       "evidence": "Listed as an IIT Delhi graduate",
+       "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      }
+     ],
+     "work": [
+      {
+       "name": "Flipkart",
+       "evidence": "Groww's founders are reported as former Flipkart staff",
+       "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia"
+      }
+     ]
+    },
+    {
+     "name": "Neeraj Singh",
+     "education": [],
+     "work": [
+      {
+       "name": "Flipkart",
+       "evidence": "Groww's founders are reported as former Flipkart staff",
+       "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia"
+      }
+     ]
+    },
+    {
+     "name": "Ishan Bansal",
+     "education": [],
+     "work": [
+      {
+       "name": "Flipkart",
+       "evidence": "Groww's founders are reported as former Flipkart staff",
+       "source": "https://yourstory.com/2020/01/turning-point-y-combinator-groww-flipkart-mafia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gupshup",
+   "domain": "gupshup.ai",
+   "sector": "SaaS",
+   "why": "Business messaging infrastructure",
+   "city": "San Francisco",
+   "founded": null,
+   "summary": "Gupshup is an American messaging platform for businesses to communicate. With primary operations in India, United States, Europe, Latin America, Africa, Middle East and South East Asia.",
+   "source": "https://en.wikipedia.org/wiki/Gupshup",
+   "founders": [
+    {
+     "name": "Beerud Sheth",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Hasura",
+   "domain": "hasura.io",
+   "sector": "Developer tools",
+   "why": "Open-source data APIs",
+   "city": "",
+   "founded": null,
+   "summary": "Open-source engine that serves data APIs.",
+   "source": "https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years",
+   "founders": [
+    {
+     "name": "Tanmai Gopal",
+     "education": [
+      {
+       "name": "IIT Madras",
+       "evidence": "Described as an IIT Madras alumnus",
+       "source": "https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Rajoshi Ghosh",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "HealthifyMe",
+   "domain": "healthifyme.com",
+   "sector": "Healthtech",
+   "why": "AI nutrition coaching",
+   "city": "Bangalore",
+   "founded": 2012,
+   "summary": "HealthifyMe is an Indian digital health and wellness company, which provides an app with services such as calorie tracking and advice on nutrition and fitness. It is available on the Android and iOS platforms, and can be used with wearable technology such as activity trackers.",
+   "source": "https://en.wikipedia.org/wiki/HealthifyMe",
+   "founders": [
+    {
+     "name": "Tushar Vashisht",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Mathew Cherian",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Sachin Shenoy",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Lenskart",
+   "domain": "lenskart.com",
+   "sector": "Consumer",
+   "why": "Omnichannel retail with in-house manufacturing",
+   "city": "Gurgaon",
+   "founded": 2008,
+   "summary": "Lenskart Solutions Limited is an Indian multinational eyewear company, based in Gurgaon. As a vertically integrated company, it designs, manufactures, distributes, and retails prescription and regular eyewear.",
+   "source": "https://en.wikipedia.org/wiki/Lenskart",
+   "founders": [
+    {
+     "name": "Peyush Bansal",
+     "education": [
+      {
+       "name": "Indian Institute of Management, Bengaluru",
+       "evidence": "Wikidata: educated at Indian Institute of Management, Bengaluru",
+       "source": "https://www.wikidata.org/wiki/Q22958497"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Amit Chaudhary",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Sumeet Kapahi",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Meesho",
+   "domain": "meesho.com",
+   "sector": "E-commerce",
+   "why": "Commerce for the next few hundred million users",
+   "city": "Bengaluru",
+   "founded": 2015,
+   "summary": "Meesho Limited (short for Meri shop, transl. My shop) is an Indian e-commerce company, headquartered in Bengaluru.",
+   "source": "https://en.wikipedia.org/wiki/Meesho",
+   "founders": [
+    {
+     "name": "Vidit Aatrey",
+     "education": [
+      {
+       "name": "IIT Delhi",
+       "evidence": "Meesho Private Limited, formerly Fashnear Technologies Private Limited, was established by IIT Delhi graduates Vidit Aatrey and Sanjeev Barnwal in December, 2015 In 2016, the founders came up with the idea of re-establishing the platform as Meesho, one that would enable country-wide shipping for res",
+       "source": "https://en.wikipedia.org/wiki/Meesho"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Sanjeev Barnwal",
+     "education": [
+      {
+       "name": "IIT Delhi",
+       "evidence": "Meesho Private Limited, formerly Fashnear Technologies Private Limited, was established by IIT Delhi graduates Vidit Aatrey and Sanjeev Barnwal in December, 2015 In 2016, the founders came up with the idea of re-establishing the platform as Meesho, one that would enable country-wide shipping for res",
+       "source": "https://en.wikipedia.org/wiki/Meesho"
+      }
+     ],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Moglix",
+   "domain": "moglix.com",
+   "sector": "B2B commerce",
+   "why": "Industrial procurement",
+   "city": "",
+   "founded": null,
+   "summary": "Moglix is an Indian e-commerce company headquartered in Singapore, established in 2015. It operates in India, the USA, the UK, and Europe.",
+   "source": "https://en.wikipedia.org/wiki/Moglix",
+   "founders": [
+    {
+     "name": "Rahul Garg",
+     "education": [
+      {
+       "name": "IIT Kanpur",
+       "evidence": "Moglix was founded in 2015 by Rahul Garg, a former Google executive and an alumnus of IIT Kanpur and ISB. The company began its operations in August 2015 and received initial funding from Ratan Tata and Accel Partners in October 2015",
+       "source": "https://en.wikipedia.org/wiki/Moglix"
+      }
+     ],
+     "work": [
+      {
+       "name": "Google",
+       "evidence": "Moglix was founded in 2015 by Rahul Garg, a former Google executive and an alumnus of IIT Kanpur and ISB. The company began its operations in August 2015 and received initial funding from Ratan Tata and Accel Partners in October 2015",
+       "source": "https://en.wikipedia.org/wiki/Moglix"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "PharmEasy",
+   "domain": "pharmeasy.in",
+   "sector": "Healthtech",
+   "why": "Medicine delivery",
+   "city": "Mumbai",
+   "founded": 2015,
+   "summary": "PharmEasy is an Indian e-pharmacy company that sells medicines, diagnostics and telehealth online. The company was founded in 2015 by Dharmil Sheth and Dhaval Shah in Mumbai with the initial seed funding provided by their parents.",
+   "source": "https://en.wikipedia.org/wiki/PharmEasy",
+   "founders": [
+    {
+     "name": "Dharmil Sheth",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Dhaval Shah",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "PhysicsWallah",
+   "domain": "pw.live",
+   "sector": "Edtech",
+   "why": "Affordable learning at scale",
+   "city": "Noida",
+   "founded": 2016,
+   "summary": "Physics Wallah Limited (PW) is an Indian educational technology company headquartered in Noida. It was started by Alakh Pandey as a YouTube channel in 2016 and was aimed at teaching physics for the JEE, NEET, and CBSE board (class 9-10) examinations.",
+   "source": "https://en.wikipedia.org/wiki/Physics_Wallah",
+   "founders": [
+    {
+     "name": "Alakh Pandey",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Pine Labs",
+   "domain": "pinelabs.com",
+   "sector": "Fintech",
+   "why": "Offline and online commerce infrastructure",
+   "city": "Noida",
+   "founded": 1998,
+   "summary": "Pine Labs is an Indian multinational Financial  Technology company headquartered in Noida, Uttar Pradesh, that provides point of sale (POS) systems and payment systems. Founded in 1998, it facilitates digital payments through Android-based POS machines that are primarily used by retailers in India, UAE, and Malaysia.",
+   "source": "https://en.wikipedia.org/wiki/Pine_Labs",
+   "founders": [
+    {
+     "name": "Lokvir Kapoor",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Rajul Garg",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Pixxel",
+   "domain": "pixxel.space",
+   "sector": "Space",
+   "why": "Hyperspectral satellites",
+   "city": "Bengaluru",
+   "founded": 2019,
+   "summary": "Pixxel (pik·sl) is a Indian private space technology company building a constellation of hyperspectral imaging satellites into a sun-synchronous orbit. Pixxel was founded by Awais Ahmed and Kshitij Khandelwal in 2019 while studying at BITS Pilani.",
+   "source": "https://en.wikipedia.org/wiki/Pixxel",
+   "founders": [
+    {
+     "name": "Awais Ahmed",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Kshitij Khandelwal",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Porter",
+   "domain": "porter.in",
+   "sector": "Logistics",
+   "why": "Intra-city logistics",
+   "city": "Bengaluru",
+   "founded": 2014,
+   "summary": "SmartShift Logistics Solutions Pvt. Ltd., doing business as Porter, is an Indian on-demand intra-city logistics company headquartered in Bengaluru, Karnataka.",
+   "source": "https://en.wikipedia.org/wiki/Porter_%28company%29",
+   "founders": [
+    {
+     "name": "Vikas Choudhary",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Uttam Digga",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Pranav Goel",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Postman",
+   "domain": "postman.com",
+   "sector": "Developer tools",
+   "why": "Global developer product built from India",
+   "city": "",
+   "founded": 2014,
+   "summary": "API development platform started in India.",
+   "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman",
+   "founders": [
+    {
+     "name": "Abhinav Asthana",
+     "education": [
+      {
+       "name": "BITS Pilani",
+       "evidence": "Reported as having studied at BITS Pilani",
+       "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman"
+      }
+     ],
+     "work": [
+      {
+       "name": "Yahoo",
+       "evidence": "Reported as having interned at Yahoo",
+       "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman"
+      }
+     ]
+    },
+    {
+     "name": "Ankit Sobti",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Abhijit Kane",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Rapido",
+   "domain": "rapido.bike",
+   "sector": "Mobility",
+   "why": "Mobility across smaller cities",
+   "city": "Bengaluru",
+   "founded": 2015,
+   "summary": "Rapido is an Indian ride-hailing service, which primarily operates as a bike taxi aggregator. Its offerings also include auto rickshaw and taxicab hailing, parcel delivery, and third-party logistics services.",
+   "source": "https://en.wikipedia.org/wiki/Rapido_%28company%29",
+   "founders": [
+    {
+     "name": "Aravind Sanka",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Pavan Guntupalli",
+     "education": [
+      {
+       "name": "Indian Institute of Technology Kharagpur",
+       "evidence": "Wikidata: educated at Indian Institute of Technology Kharagpur",
+       "source": "https://www.wikidata.org/wiki/Q135273993"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "SR Rishikesh",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Razorpay",
+   "domain": "razorpay.com",
+   "sector": "Fintech",
+   "why": "Developer-first payments with hard reliability problems",
+   "city": "Bengaluru",
+   "founded": 2014,
+   "summary": "Indian payments and business banking company.",
+   "source": "https://yourstory.com/2017/08/razorpay-digital-payments-platform",
+   "founders": [
+    {
+     "name": "Harshil Mathur",
+     "education": [
+      {
+       "name": "IIT Roorkee",
+       "evidence": "Reported as an IIT Roorkee alumnus",
+       "source": "https://yourstory.com/2019/07/mavericks-harshil-mathur-startup-razorpay"
+      }
+     ],
+     "work": [
+      {
+       "name": "Schlumberger",
+       "evidence": "Reported as working at Schlumberger before Razorpay",
+       "source": "https://yourstory.com/2017/08/razorpay-digital-payments-platform"
+      }
+     ]
+    },
+    {
+     "name": "Shashank Kumar",
+     "education": [
+      {
+       "name": "IIT Roorkee",
+       "evidence": "Reported as an IIT Roorkee alumnus",
+       "source": "https://yourstory.com/2019/07/mavericks-harshil-mathur-startup-razorpay"
+      }
+     ],
+     "work": [
+      {
+       "name": "Microsoft",
+       "evidence": "Reported as working at Microsoft before Razorpay",
+       "source": "https://yourstory.com/2017/08/razorpay-digital-payments-platform"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sarvam AI",
+   "domain": "sarvam.ai",
+   "sector": "AI",
+   "why": "Indian-language foundation models",
+   "city": "Bengaluru",
+   "founded": 2023,
+   "summary": "Sarvam AI (lit. 'all' or 'wholeness') is an Indian artificial intelligence company headquartered in Bengaluru, Karnataka. Founded in 2023, the company develops large language models (LLMs) such as Indus and multimodal AI systems with a focus on Indian languages and region-specific use cases.",
+   "source": "https://en.wikipedia.org/wiki/Sarvam_AI",
+   "founders": [
+    {
+     "name": "Vivek Raghavan",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Pratyush Kumar",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "ShareChat",
+   "domain": "sharechat.com",
+   "sector": "Social",
+   "why": "Indian-language social content",
+   "city": "",
+   "founded": null,
+   "summary": "ShareChat is an Indian social networking service platform, owned by Bangalore-based Mohalla Tech. It was founded by Ankush Sachdeva, Bhanu Pratap Singh and Farid Ahsan, and incorporated on 8 January 2015.",
+   "source": "https://en.wikipedia.org/wiki/ShareChat",
+   "founders": [
+    {
+     "name": "Ankush Sachdeva",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Bhanu Pratap Singh",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Farid Ahsan",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Skyroot Aerospace",
+   "domain": "skyroot.in",
+   "sector": "Space",
+   "why": "Private orbital launch vehicles",
+   "city": "Hyderabad",
+   "founded": 2018,
+   "summary": "Skyroot Aerospace Private Limited is an Indian private aerospace manufacturer and commercial launch service provider headquartered in Hyderabad, Telangana. The company was founded by two former ISRO scientists, Pawan Kumar Chandana, and Naga Bharath Daka.",
+   "source": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+   "founders": [
+    {
+     "name": "Pawan Kumar Chandana",
+     "education": [
+      {
+       "name": "IIT Kharagpur",
+       "evidence": "Reported as an IIT Kharagpur alumnus",
+       "source": "https://www.ibtimes.co.in/pawan-chandana-bharath-daka-duo-behind-indias-historic-vikram-1-mission-903977"
+      }
+     ],
+     "work": [
+      {
+       "name": "ISRO",
+       "evidence": "The company was founded by two former ISRO scientists, Pawan Kumar Chandana, and Naga Bharath Daka",
+       "source": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      }
+     ]
+    },
+    {
+     "name": "Naga Bharath Daka",
+     "education": [],
+     "work": [
+      {
+       "name": "ISRO",
+       "evidence": "The company was founded by two former ISRO scientists, Pawan Kumar Chandana, and Naga Bharath Daka",
+       "source": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ultraviolette",
+   "domain": "ultraviolette.com",
+   "sector": "EV",
+   "why": "Performance electric motorcycles",
+   "city": "Bangalore",
+   "founded": 2016,
+   "summary": "Ultraviolette Automotive is an Indian electric vehicle startup company based in Bangalore, India. it was founded by Narayan Subramaniam and Niraj Rajmohan in 2016. Ultraviolette Automotive was founded in 2016 by Narayan Subramaniam (CEO) and Niraj Rajmohan (CTO).",
+   "source": "https://en.wikipedia.org/wiki/Ultraviolette_Automotive",
+   "founders": [
+    {
+     "name": "Narayan Subramaniam",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Niraj Rajmohan",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Unacademy",
+   "domain": "unacademy.com",
+   "sector": "Edtech",
+   "why": "Consumer learning product",
+   "city": "Bangalore",
+   "founded": 2015,
+   "summary": "Unacademy is an Indian educational technology company. The company is headquartered in Bengaluru.",
+   "source": "https://en.wikipedia.org/wiki/Unacademy",
+   "founders": [
+    {
+     "name": "Gaurav Munjal",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Hemesh Singh",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Roman Saini",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Uniphore",
+   "domain": "uniphore.com",
+   "sector": "AI",
+   "why": "Voice and enterprise AI",
+   "city": "Palo Alto",
+   "founded": 2008,
+   "summary": "Uniphore is an American software company that develops artificial intelligence platforms for business use. The company is headquartered in Palo Alto, California, with offices in the United States, United Kingdom, Spain, Israel, United Arab Emirates, and India.",
+   "source": "https://en.wikipedia.org/wiki/Uniphore",
+   "founders": [
+    {
+     "name": "Umesh Sachdev",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Ravi Saraogi",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Urban Company",
+   "domain": "urbancompany.com",
+   "sector": "Consumer",
+   "why": "Quality control in home services",
+   "city": "Gurgaon",
+   "founded": 2014,
+   "summary": "Urban Company Limited, formerly known as UrbanClap, is an Indian multinational company that operates an online platform for booking home and personal services. The company was founded in 2014 by Abhiraj Singh Bhal, Varun Khaitan, and Raghav Chandra and is headquartered in Gurgaon, Haryana.",
+   "source": "https://en.wikipedia.org/wiki/Urban_Company",
+   "founders": [
+    {
+     "name": "Abhiraj Singh Bhal",
+     "education": [
+      {
+       "name": "IIT Kanpur",
+       "evidence": "Reported as an IIT Kanpur graduate",
+       "source": "https://startuptalky.com/urban-company-success-story"
+      }
+     ],
+     "work": [
+      {
+       "name": "Boston Consulting Group",
+       "evidence": "Reported as a former BCG consultant",
+       "source": "https://startuptalky.com/urban-company-success-story"
+      }
+     ]
+    },
+    {
+     "name": "Varun Khaitan",
+     "education": [
+      {
+       "name": "IIT Kanpur",
+       "evidence": "IIT Kanpur profile lists an alumnus profile",
+       "source": "https://iitk.ac.in/dora/profile/varun-khaitan"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Raghav Chandra",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Whatfix",
+   "domain": "whatfix.com",
+   "sector": "SaaS",
+   "why": "Product adoption software",
+   "city": "San Jose",
+   "founded": 2014,
+   "summary": "Whatfix is an Indian SaaS-based digital adoption platform that provides in-app guidance, training, and performance support for web applications and software products. The company is headquartered in San Jose, California, United States and Bengaluru, Karnataka, India.",
+   "source": "https://en.wikipedia.org/wiki/Whatfix",
+   "founders": [
+    {
+     "name": "Khadim Batti",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Vara Kumar",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Yellow.ai",
+   "domain": "yellow.ai",
+   "sector": "AI",
+   "why": "Conversational AI for enterprises",
+   "city": "San Mateo",
+   "founded": 2016,
+   "summary": "Yellow.ai, formerly Yellow Messenger, is a multinational company headquartered in San Mateo, California focused on customer service automation. It was founded in 2016 and provides an AI platform for automating customer support experiences across chat and voice.",
+   "source": "https://en.wikipedia.org/wiki/Yellow.ai",
+   "founders": [
+    {
+     "name": "Raghu Ravinutala",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Jaya Kishore Reddy Gollareddy",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Rashid Khan",
+     "education": [],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Zepto",
+   "domain": "zeptonow.com",
+   "sector": "Quick commerce",
+   "why": "Fast-moving logistics and young founders",
+   "city": "",
+   "founded": 2021,
+   "summary": "Quick grocery delivery company.",
+   "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12",
+   "founders": [
+    {
+     "name": "Aadit Palicha",
+     "education": [
+      {
+       "name": "Stanford University",
+       "evidence": "Reported as a Stanford computer science dropout",
+       "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12"
+      }
+     ],
+     "work": []
+    },
+    {
+     "name": "Kaivalya Vohra",
+     "education": [
+      {
+       "name": "Stanford University",
+       "evidence": "Reported as a Stanford computer science dropout",
+       "source": "https://www.businesstoday.in/latest/corporate/story/how-two-19-year-old-stanford-dropouts-founded-zepto-312034-2021-11-12"
+      }
+     ],
+     "work": []
+    }
+   ]
+  },
+  {
+   "name": "Zerodha",
+   "domain": "zerodha.com",
+   "sector": "Fintech",
+   "why": "Bootstrapped and profitable with a small strong tech team",
+   "city": "Bengaluru",
+   "founded": 2010,
+   "summary": "Zerodha Broking Ltd is an Indian brokerage and financial services company, based in Bengaluru. It offers an online trading platform that facilitates institutional and retail trading of stocks, derivatives, currencies, commodities, mutual funds, and bonds.",
+   "source": "https://en.wikipedia.org/wiki/Zerodha",
+   "founders": [
+    {
+     "name": "Nithin Kamath",
+     "education": [],
+     "work": []
+    },
+    {
+     "name": "Nikhil Kamath",
+     "education": [],
+     "work": []
+    }
+   ]
+  }
+ ]
+}
